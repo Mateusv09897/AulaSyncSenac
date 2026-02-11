@@ -1,0 +1,35 @@
+[
+  {
+    "id": "UC1",
+    "titulo": "Planejar e executar a montagem de computadores",
+    "carga_horaria_min": "84h",
+    "carga_horaria_max": "84h",
+    "indicadores": [
+      "Descreve funcionalidades e aplicações da arquitetura de computadores.",
+      "Utiliza medidas de prevenção contra descargas eletrostáticas.",
+      "Monta computadores conforme recomendações e procedimentos técnicos."
+    ],
+    "conhecimentos": [
+      "Sistema Operacional e estrutura de arquivos",
+      "Fundamentos de arquitetura de computadores",
+      "Memórias e dispositivos de entrada e saída"
+    ]
+  },
+  {
+    "id": "UC11",
+    "titulo": "Executar teste e implantação de aplicativos computacionais",
+    "carga_horaria_min": "60h",
+    "carga_horaria_max": "60h",
+    "indicadores": [
+      "Implanta o aplicativo de teste de acordo com os requisitos técnicos da plataforma.",
+      "Executa o roteiro de testes conforme os requisitos e funcionalidades do projeto.",
+      "Utiliza ferramentas específicas de testes de acordo com as especificações técnicas."
+    ],
+    "conhecimentos": [
+      "Testes de software: conceito, caso, defeito, falha e critérios de aceitação",
+      "Níveis de teste: unitário, integração e aceitação",
+      "Técnicas de teste: caixa preta e caixa branca",
+      "Ferramentas de testes: JUnit, Selenium"
+    ]
+  }
+]
